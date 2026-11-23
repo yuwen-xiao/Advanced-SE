@@ -8,6 +8,8 @@ coverage/
 # Keep the published slide deck, but not other build outputs
 !vibe-coding-introduce/dist/
 !vibe-coding-introduce/dist/**
+!agentic-software-sharing/dist/
+!agentic-software-sharing/dist/**
 
 # IDE
 .idea/
