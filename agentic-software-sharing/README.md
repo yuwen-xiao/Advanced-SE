@@ -6,7 +6,7 @@
 
 推荐直接下载 PDF，无需安装开发环境：
 
-- [下载 PDF：agentic-software.pdf](./agentic-software.pdf)
+- [下载 PDF：agentic-software.pdf](./agentic-software.pdf?raw=true)
 - [网页幻灯片：dist/index.html](./dist/index.html)
 - [Markdown 源文件：agentic-software.md](./agentic-software.md)
 

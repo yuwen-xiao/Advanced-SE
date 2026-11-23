@@ -1,3 +1,12 @@
+<style id="print-last-page-fix">
+@media print {
+  html.print-pdf .reveal .slides .pdf-page:last-child {
+    page-break-after: auto !important;
+    break-after: auto !important;
+  }
+}
+</style>
+
 <div style="max-width:1080px;margin:0 auto;text-align:center;">
 <h1 style="font-size:78px;line-height:1.04;font-weight:500;text-align:center;margin:0 0 24px;">The End of<br>Software Engineering</h1>
 <p style="font-size:28px;line-height:1.4;color:#334155;margin:0 auto;max-width:940px;">How AI Agents Are<br>Fundamentally Restructuring the Software Paradigm</p>
