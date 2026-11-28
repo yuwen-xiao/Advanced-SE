@@ -15,6 +15,7 @@
 .deck-quote { font-family: 'Lato','STKaiti','KaiTi',serif !important; font-size: 32px !important; line-height: 1.45 !important; font-weight: 300 !important; }
 .deck-number { font-family: 'Lato',sans-serif !important; }
 .deck-formula { font-family: 'Lato',sans-serif !important; font-size: 28px !important; line-height: 1.35 !important; }
+.page2-bottom { position: relative; top: 250px; }
 </style>
 
 <div style="max-width:1080px;margin:0 auto;text-align:center;">
@@ -35,6 +36,11 @@
 <p>① Agent 不是工具升级，而是软件范式变化</p>
 <p>② 代码从“系统本身”变成“运行时工具”</p>
 <p>③ 人的角色从代码作者变成意图架构师</p>
+</div>
+
+<div class="page2-bottom">
+<div style="width:100%;height:1px;background:#6a005f;margin:0 0 8px;"></div>
+<p style="font-size:19px;color:#64748b;margin:0;">注：论文观点、个人观点已在页面中通过 PAPER / MY TAKE 标签区分。</p>
 </div>
 
 ---
@@ -67,9 +73,11 @@
 </div>
 </div>
 
-<div style="margin-top:18px;padding:10px 18px;background:white;border:1px solid #e2e8f0;text-align:center;font-size:25px;color:#6a005f;">
-代码可以临时，<strong>系统约束不能临时。</strong>
-</div>
+<hr>
+
+<blockquote style="text-align:center;">
+<p>代码可以临时，<strong>系统约束不能临时。</strong></p>
+</blockquote>
 
 ---
 
@@ -208,7 +216,9 @@ LLM<br><span style="font-size:23px;">运行时推理核心</span>
 
 <hr>
 
-> 难点不只是“生成”，而是让系统在时间维度上保持连贯。
+<blockquote style="text-align:center;">
+<p>难点不只是“生成”，而是让系统在时间维度上保持连贯。</p>
+</blockquote>
 
 ---
 
@@ -373,9 +383,9 @@ LLM<br><span style="font-size:23px;">运行时推理核心</span>
 </div>
 </div>
 
-<div class="deck-quote" style="margin-top:18px;padding:14px 24px;background:#172033;color:white;border-radius:9px;text-align:center;font-size:24px;">
-判断力不是循环次数，而是任务难度、反馈质量和责任范围。
-</div>
+<hr>
+
+> 判断力不是循环次数，而是任务难度、反馈质量和责任范围。
 
 ---
 
@@ -410,13 +420,13 @@ LLM<br><span style="font-size:23px;">运行时推理核心</span>
 </div>
 </div>
 
-<div style="margin-top:18px;padding:12px 18px;background:#f1f5f9;text-align:center;font-size:25px;">
-驾驭 Agent，不是不断改 Prompt，而是设计它工作的条件。
-</div>
-
 <div style="margin-top:12px;padding:9px 18px;background:#faf5fb;border-left:7px solid #6a005f;text-align:center;font-size:21px;color:#475569;">
 责任与治理贯穿四项能力，而不是第五个并列项。
 </div>
+
+<hr>
+
+> 驾驭 Agent，不是不断改 Prompt，而是设计它工作的条件。
 
 ---
 
@@ -435,7 +445,9 @@ LLM<br><span style="font-size:23px;">运行时推理核心</span>
 
 <hr>
 
-> 好的需求不是“描述功能”，而是定义成功的证据。
+<blockquote style="text-align:center;">
+<p>好的需求不是“描述功能”，而是定义成功的证据。</p>
+</blockquote>
 
 
 ---
@@ -466,7 +478,9 @@ LLM<br><span style="font-size:23px;">运行时推理核心</span>
 
 <hr>
 
-> 上下文窗口是工作记忆，不是仓库垃圾桶。
+<blockquote style="text-align:center;">
+<p>上下文窗口是工作记忆，不是仓库垃圾桶。</p>
+</blockquote>
 
 
 ---
@@ -518,7 +532,9 @@ LLM<br><span style="font-size:23px;">运行时推理核心</span>
 
 <hr>
 
-> 信任不应该来自模型的自信，而应该来自可重复的证据。
+<blockquote style="text-align:center;">
+<p>信任不应该来自模型的自信，而应该来自可重复的证据。</p>
+</blockquote>
 
 
 ---
@@ -550,7 +566,7 @@ LLM<br><span style="font-size:23px;">运行时推理核心</span>
 
 <div class="deck-body" style="display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px;font-size:26px;">
 <div style="min-height:118px;padding:20px 24px;background:#faf5fb;border-left:7px solid #6a005f;display:flex;align-items:center;">AI 时代，我们应该培养什么不可外包的能力？</div>
-<div style="min-height:118px;padding:20px 24px;background:#eff6ff;border-left:7px solid #2563eb;display:flex;align-items:center;">AI 在真实软件工程中到底提升了多少效率？自动化了什么程度？</div>
+<div style="min-height:118px;padding:20px 24px;background:#eff6ff;border-left:7px solid #2563eb;display:flex;align-items:center;">AI 在真实软件工程中到底提升了多少效率？自动化到了什么程度？</div>
 <div style="min-height:118px;padding:20px 24px;background:#fff7ed;border-left:7px solid #c2410c;display:flex;align-items:center;">AI 是否扼杀了人的主动思考与创新能力？</div>
 <div style="min-height:118px;padding:20px 24px;background:#f0fdfa;border-left:7px solid #0f766e;display:flex;align-items:center;">AI 是否增加了我们的认知负担？</div>
 </div>
@@ -582,9 +598,11 @@ LLM<br><span style="font-size:23px;">运行时推理核心</span>
 </div>
 </div>
 
-<div style="margin:26px 24px 0;padding:18px 24px;background:#fff;border:1px solid #e2e8f0;text-align:center;">
-<p class="deck-quote" style="font-size:28px;margin:0;"><red>软件工程没有结束，少写代码不等于少做工程。</red></p>
-</div>
+<hr>
+
+<blockquote style="text-align:center;">
+<p><red>软件工程没有结束，少写代码不等于少做工程。</red></p>
+</blockquote>
 
 ---
 
@@ -605,5 +623,4 @@ LLM<br><span style="font-size:23px;">运行时推理核心</span>
 
 <div style="padding:16px 22px;background:#faf5fb;border-left:8px solid #6a005f;">
 <p style="font-size:26px;margin:0;">本分享由 <strong>yuwen-xiao</strong> 与 <strong>DeepSeek-codex</strong> 共同创作。</p>
-<p style="font-size:20px;margin:8px 0 0;color:#475569;">论文观点、个人判断与工程建议已在页面中通过 PAPER / MY TAKE 标签区分。</p>
 </div>
