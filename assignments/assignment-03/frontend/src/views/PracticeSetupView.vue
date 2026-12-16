@@ -457,7 +457,7 @@ async function exportWorksheetPdf() {
         </div>
       </header>
       <div class="worksheet-pdf-guide">
-        <strong>要求：</strong>每题包含三个数、两个运算符；结果与中间过程均为 0～100 的整数。
+        <strong>要求：</strong>结果与中间过程均为 0～100 的整数；除法必须整除且除数不为 0；同次练习题目不重复。
       </div>
       <div class="worksheet-pdf-grid">
         <div v-for="question in worksheet.questions" :key="question.number" class="worksheet-pdf-line">
