@@ -359,6 +359,10 @@ function logout() {
 .page-enter-active, .page-leave-active { transition: opacity .18s ease, transform .18s ease; }
 .page-enter-from { opacity: 0; transform: translateY(5px); }
 .page-leave-to { opacity: 0; }
+@media (min-width: 901px) {
+  .topbar { display: none; }
+}
+
 @media (max-width: 900px) {
   .sidebar { transform: translateX(-100%); transition: transform .22s ease; }
   .sidebar.open { transform: translateX(0); }
